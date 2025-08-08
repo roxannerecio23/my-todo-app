@@ -1,0 +1,146 @@
+/* App container */
+.App {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #77a9db;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.App-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.App-header h1 {
+  color: #333;
+}
+
+/* Add Form */
+.add-todo-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.add-todo-form input,
+.add-todo-form select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+}
+
+.add-todo-form button {
+  padding: 8px 16px;
+  background: #4cafef;
+  border: none;
+  color: rgb(182, 77, 77);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-todo-form button:hover {
+  background: #2196f3;
+}
+
+/* Todo list */
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  background: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.todo-item input[type="text"] {
+  flex: 1;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-item .category {
+  font-size: 0.85rem;
+  background: #98e291;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.todo-item .priority {
+  font-size: 0.85rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Priority colors */
+.priority-high {
+  border-left: 5px solid #1a39c0; /* Red */
+}
+
+.priority-medium {
+  border-left: 5px solid #b30195; /* Orange */
+}
+
+.priority-low {
+  border-left: 5px solid #c1e204; /* Green */
+}
+
+/* Buttons */
+.edit-btn,
+.delete-btn,
+.save-btn {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #72c525;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #0aaf26;
+}
+
+.delete-btn {
+  background: #191cdd;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #e913d7;
+}
+
+.save-btn {
+  background: #a8e600;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #eb1f9d;
+}
+
+/* Stats */
+.todo-stats {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #dbdf00;
+}
